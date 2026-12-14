@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tomiro · Cảnh báo tốc độ bằng tiếng Việt cho Android</title>
+<meta name="description" content="Xem giới hạn tốc độ và nghe cảnh báo bằng tiếng Việt khi lái xe. Tải Tomiro cho Android và thử nhận diện biển báo bằng video có sẵn.">
+<meta name="theme-color" content="#12132b">
+<link rel="icon" href="tomiro.svg">
+<style>
+*{box-sizing:border-box}html{background:#12132b;color:#fff7e8;font:17px/1.55 system-ui,sans-serif;scroll-padding:2rem}body{margin:0;background:radial-gradient(ellipse at 80% 14%,#292b55,transparent 42%)}main,header,footer{width:min(1120px,90%);margin:auto}header,footer,nav,.brand,.status,.meters,.ahead,.cta{display:flex;align-items:center;gap:1rem}header,footer,.meters,.ahead{justify-content:space-between}header{padding:26px 0}.brand{font-size:1.5rem;letter-spacing:-1px;font-weight:850;gap:9px}.brand img{width:42px}
+a{color:#ffac90;text-underline-offset:4px}nav a{color:#e1e1f7;text-decoration:none;font-size:.9rem}a:hover{text-decoration:underline}a:focus-visible,summary:focus-visible{outline:3px solid #ff9978;outline-offset:5px}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:6%;align-items:center;padding:72px 0 90px}.tag{font-size:.77rem;text-transform:uppercase;letter-spacing:.13em;font-weight:750;color:#ff9978}h1,h2,h3,p{margin:0}h1{font-size:clamp(2.7rem,5.1vw,4.15rem);line-height:1.12;letter-spacing:-.052em;margin:20px 0}h1 span{color:#ff9978}p,li,small,footer{color:#c6c7e1}p{max-width:62ch}small{display:block;font-size:.82rem}.intro{font-size:1.1rem;max-width:43ch}.cta{background:#ff9978;color:#12132b;font-size:1.06rem;font-weight:750;border-radius:15px;padding:15px 24px;width:fit-content;text-decoration:none;margin:28px 0 12px}.cta:hover{background:#ffb198;text-decoration:none}
+figure{margin:0}.dash{padding:26px;border:1px solid #48496c;border-radius:32px;background:linear-gradient(#252648,#161732);box-shadow:0 32px 62px #07081b80}.status{color:#c6c7e1;font-size:.85rem;gap:9px}.dot{width:9px;height:9px;border-radius:50%;background:#76e4c6}.meters{justify-content:space-evenly;padding:36px 0 48px;text-align:center;font-weight:800}.speed{font-size:clamp(4.5rem,8vw,6.5rem);letter-spacing:-.08em;line-height:1}.speed small{font-weight:500;letter-spacing:0;margin-top:10px}.sign{position:relative;display:grid;place-items:center;width:clamp(107px,12vw,150px);aspect-ratio:1;background:white;border:clamp(11px,1.35vw,17px) solid #dc2a1d;border-radius:50%;color:#111;font-size:clamp(2.75rem,5vw,4rem);letter-spacing:-.06em}.sign b{position:absolute;bottom:-25%;right:-25%;color:white;background:#155ac4;border-radius:50%;width:57%;aspect-ratio:1;display:grid;place-items:center;font-size:.5em;letter-spacing:-.04em}.ahead{background:#333456;border-radius:14px;padding:14px 17px;font-weight:650;gap:9px}.ahead strong{margin-left:auto;color:#ff9978}.ahead svg{color:#ff9978;flex:none}figcaption{text-align:center;color:#bbbcd7;font-size:.78rem;margin-top:18px}
+section:not(.hero),footer{border-top:1px solid #383957;padding:46px 0}h2{font-size:clamp(1.6rem,3vw,2.3rem);letter-spacing:-.035em;line-height:1.23;margin-bottom:26px}h3{font-size:1.12rem;margin-bottom:10px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}.grid p,li{font-size:.96rem}ol{padding-left:1.4rem}li{margin:12px 0;padding-left:6px}li::marker{color:#ff9978;font-weight:bold}strong{color:#fff7e8}details{border-top:1px solid #383957;padding:18px 0}summary{cursor:pointer;font-weight:650}details p{margin:12px 0}code{overflow-wrap:anywhere;font-size:.87rem;color:#ffc2ac}footer{font-size:.9rem;flex-wrap:wrap}
+@media(max-width:800px){.hero,.grid{grid-template-columns:1fr;gap:34px}.hero{padding:40px 0 50px}figure{width:min(100%,450px);margin:auto}.grid{gap:24px}.dash{padding:20px}.ahead{font-size:.92rem}header{padding:18px 0}nav a{font-size:.82rem}.brand{font-size:1.25rem}.brand img{width:34px}nav{gap:12px}.intro{font-size:1rem}h1{font-size:clamp(2.1rem,9vw,3.5rem)}}
+@media(max-width:380px){nav a:first-child{display:none}.ahead{padding:12px 8px;font-size:.8rem}.dash{padding:14px}.meters{gap:.2rem}}
+</style>
+</head>
+<body>
+<header><div class="brand"><img src="tomiro.svg" alt="">Tomiro</div><nav><a href="#cai-dat">Cài đặt</a><a href="#rieng-tu">Quyền riêng tư</a></nav></header>
+<main>
+<section class="hero"><div>
+<div class="tag">Android · Bản thử nghiệm 25</div>
+<h1>Biết giới hạn tốc độ.<br><span>Nghe cảnh báo bằng tiếng Việt.</span></h1>
+<p class="intro">Tomiro dùng GPS và bản đồ ngoại tuyến để hiển thị tốc độ cho phép. Ứng dụng nhắc bạn khi chạy quá tốc độ và báo trước camera trên đường.</p>
+<a class="cta" href="https://github.com/layatai/tomiro/releases/download/v1.0.0-25/Tomiro-1.0.0-25.apk"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Tải Tomiro cho Android</a>
+<small>APK · 183 MB · Android 7.0 trở lên</small>
+<small>Chứng chỉ Android Debug · <a href="#cai-dat">Hướng dẫn cài đặt</a></small>
+</div>
+<figure><div class="dash" aria-label="Ví dụ xe chạy 76 km/h, tốc độ tối đa 80, tối thiểu 60">
+<div class="status"><span class="dot"></span>Đã định vị GPS</div>
+<div class="meters"><div class="speed">76<small>km/h</small></div><div class="sign">80<b>60</b></div></div>
+<div class="ahead"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="6" width="20" height="15" rx="3"/><circle cx="12" cy="13" r="4"/><path d="m5 6 3-3h8l3 3"/></svg>Camera tốc độ <strong>400 m</strong></div>
+</div><figcaption>Minh họa màn hình lái xe của Tomiro</figcaption></figure>
+</section>
+<section><h2>Trước khi lên đường</h2><div class="grid">
+<div><h3>Chọn khoảng cách báo trước</h3><p>Trong mục Điều chỉnh, chọn thời điểm nghe nhắc về camera tốc độ, đèn tín hiệu hoặc khu đông dân cư.</p></div>
+<div><h3>Đọc hai biển tốc độ</h3><p>Vòng đỏ cho biết tốc độ tối đa. Khi có dữ liệu, vòng xanh hiển thị tốc độ tối thiểu trên đoạn đường bạn đang đi.</p></div>
+<div><h3>Thử bằng video có sẵn</h3><p>Khi đã đỗ xe, mở Điều chỉnh → Thử video. Chọn một đoạn phim để xem Tomiro nhận diện biển báo ngay trên điện thoại.</p></div>
+</div></section>
+<section id="cai-dat"><h2>Cài đặt bản thử nghiệm</h2>
+<ol><li>Đỗ xe an toàn. Tải <strong>Tomiro-1.0.0-25.apk</strong> từ nút phía trên.</li>
+<li>Mở tệp trong thư mục Tải xuống. Kiểm tra tên ứng dụng và nguồn tải trước khi cài đặt. Nếu Android chặn tệp vì lý do bảo mật, hãy dừng lại.</li>
+<li>Mở Tomiro và cấp quyền vị trí để xem tốc độ. Camera hành trình chỉ cần thiết khi bạn muốn quay video.</li></ol>
+<details><summary>Kiểm tra tệp APK</summary><p>Phiên bản 1.0.0, bản dựng 25, ký bằng chứng chỉ Android Debug. Đối chiếu mã SHA-256 của tệp đã tải với giá trị sau.</p><code>8222335ebc66c5fbf90b0c704cd1611e1bfbce766c87e7543a805e426ffad1c5</code></details>
+<details open><summary>Giới hạn của bản thử nghiệm</summary><p>Bản đồ có thể thiếu dữ liệu. Camera có thể đọc sai hoặc bỏ sót biển báo. Luôn tuân theo biển báo thực tế và chỉ thao tác khi đã đỗ xe an toàn.</p><p>Nếu bật ưu tiên camera, giới hạn nhận diện từ video thử cũng có thể thay đổi cảnh báo tốc độ.</p></details>
+</section>
+<section id="rieng-tu"><h2>Quyền riêng tư</h2>
+<details open><summary>Vị trí và hành trình</summary><p>Tomiro xử lý vị trí trên điện thoại. Lịch sử chuyến đi có thể chứa tọa độ khi vượt tốc độ. Bạn có thể xóa từng chuyến hoặc toàn bộ lịch sử.</p><p>Nếu bật đóng góp dữ liệu, Tomiro lưu tọa độ GPS chính xác, thời gian, hướng đi, tốc độ, giới hạn và cảnh báo. Lựa chọn này được giữ qua các lần mở ứng dụng. Bạn có thể xóa hoặc xuất từng bản ghi. Tệp xuất do bạn quản lý.</p></details>
+<details><summary>Video và thông báo</summary><p>Camera hành trình lưu video không âm thanh vào thư viện. Ẩn hình vẫn tiếp tục quay. Thư viện có thể đồng bộ video theo cài đặt sao lưu của bạn.</p><p>Tomiro phân tích video trên thiết bị. Nếu bạn cấp quyền đọc thông báo, nội dung chỉ được dùng tạm thời để hiển thị và đọc thành tiếng. Bạn có thể thu hồi quyền trong cài đặt Android.</p></details>
+<details><summary>Bản đồ và dữ liệu</summary><p>Bản thử nghiệm này có sẵn bản đồ ngoại tuyến. Tomiro không tự tải lên hành trình, video hoặc nội dung thông báo.</p><p>Dữ liệu tốc độ tối thiểu © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, theo <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>.</p></details>
+</section>
+</main>
+<footer><span>Tomiro · 1.0.0 (25)</span><a href="https://github.com/layatai/tomiro/issues">Gửi phản hồi trên GitHub</a></footer>
+</body></html>
