@@ -15,6 +15,8 @@ figure{margin:0}.dash{padding:26px;border:1px solid #48496c;border-radius:32px;b
 section:not(.hero),footer{border-top:1px solid #383957;padding:46px 0}h2{font-size:clamp(1.6rem,3vw,2.3rem);letter-spacing:-.035em;line-height:1.23;margin-bottom:26px}h3{font-size:1.12rem;margin-bottom:10px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}.grid p,li{font-size:.96rem}ol{padding-left:1.4rem}li{margin:12px 0;padding-left:6px}li::marker{color:#ff9978;font-weight:bold}strong{color:#fff7e8}details{border-top:1px solid #383957;padding:18px 0}summary{cursor:pointer;font-weight:650}details p{margin:12px 0}code{overflow-wrap:anywhere;font-size:.87rem;color:#ffc2ac}footer{font-size:.9rem;flex-wrap:wrap}
 @media(max-width:800px){.hero,.grid{grid-template-columns:1fr;gap:34px}.hero{padding:40px 0 50px}figure{width:min(100%,450px);margin:auto}.grid{gap:24px}.dash{padding:20px}.ahead{font-size:.92rem}header{padding:18px 0}nav a{font-size:.82rem}.brand{font-size:1.25rem}.brand img{width:34px}nav{gap:12px}.intro{font-size:1rem}h1{font-size:clamp(2.1rem,9vw,3.5rem)}}
 @media(max-width:380px){nav a:first-child{display:none}.ahead{padding:12px 8px;font-size:.8rem}.dash{padding:14px}.meters{gap:.2rem}}
+#demo{display:grid;grid-template-columns:1fr 1.7fr;gap:5%;align-items:center}#demo video{display:block;width:100%;aspect-ratio:4/3;background:#12132b;border:1px solid #48496c;border-radius:18px}#demo h2{margin:12px 0 16px}#demo p{margin-bottom:16px}.watch{display:inline-block;margin-top:16px;font-weight:650}
+@media(max-width:800px){#demo{grid-template-columns:1fr;gap:22px}}
 </style>
 </head>
 <body>
@@ -27,12 +29,24 @@ section:not(.hero),footer{border-top:1px solid #383957;padding:46px 0}h2{font-si
 <a class="cta" href="https://github.com/layatai/tomiro/releases/download/v1.0.0-25/Tomiro-1.0.0-25.apk"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Tải Tomiro cho Android</a>
 <small>APK · 183 MB · Android 7.0 trở lên</small>
 <small>Chứng chỉ Android Debug · <a href="#cai-dat">Hướng dẫn cài đặt</a></small>
+<a class="watch" href="#demo">▶ Xem video giới thiệu · 22 giây</a>
 </div>
 <figure><div class="dash" aria-label="Ví dụ xe chạy 76 km/h, tốc độ tối đa 80, tối thiểu 60">
 <div class="status"><span class="dot"></span>Đã định vị GPS</div>
 <div class="meters"><div class="speed">76<small>km/h</small></div><div class="sign">80<b>60</b></div></div>
 <div class="ahead"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="6" width="20" height="15" rx="3"/><circle cx="12" cy="13" r="4"/><path d="m5 6 3-3h8l3 3"/></svg>Camera tốc độ <strong>400 m</strong></div>
 </div><figcaption>Minh họa màn hình lái xe của Tomiro</figcaption></figure>
+</section>
+<section id="demo" aria-labelledby="demo-title">
+<div><div class="tag">Lái xe mô phỏng · 22 giây</div>
+<h2 id="demo-title">Nghe thử Tomiro trên đường</h2>
+<p>Bật âm thanh để nghe Tomiro báo trước camera tốc độ và đèn giao thông. Khi xe vượt ngưỡng cảnh báo, màn hình chuyển đỏ.</p>
+<a href="tomiro-demo.mp4" download>Tải video MP4</a></div>
+<video controls playsinline preload="none" poster="demo-poster.jpg" aria-label="Tomiro báo giới hạn tốc độ, camera và đèn giao thông bằng tiếng Việt">
+<source src="tomiro-demo.mp4" type="video/mp4">
+<track kind="captions" label="Tiếng Việt" src="demo-vi.vtt" srclang="vi">
+<a href="tomiro-demo.mp4">Mở video giới thiệu Tomiro</a>
+</video>
 </section>
 <section><h2>Trước khi lên đường</h2><div class="grid">
 <div><h3>Chọn khoảng cách báo trước</h3><p>Trong mục Điều chỉnh, chọn thời điểm nghe nhắc về camera tốc độ, đèn tín hiệu hoặc khu đông dân cư.</p></div>
