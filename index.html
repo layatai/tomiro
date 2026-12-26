@@ -17,6 +17,7 @@ section:not(.hero),footer{border-top:1px solid #383957;padding:46px 0}h2{font-si
 @media(max-width:380px){nav a:first-child{display:none}.ahead{padding:12px 8px;font-size:.8rem}.dash{padding:14px}.meters{gap:.2rem}}
 #demo{display:grid;grid-template-columns:1fr 1.7fr;gap:5%;align-items:center}#demo video{display:block;width:100%;aspect-ratio:4/3;background:#12132b;border:1px solid #48496c;border-radius:18px}#demo h2{margin:12px 0 16px}#demo p{margin-bottom:16px}.watch{display:inline-block;margin-top:16px;font-weight:650}
 @media(max-width:800px){#demo{grid-template-columns:1fr;gap:22px}}
+.cta.dev{background:transparent;color:#ffb198;border:1px solid #ff9978;font-size:1rem;padding:11px 20px;margin:20px 0 8px}.cta.dev:hover{background:#372639}
 </style>
 </head>
 <body>
@@ -30,6 +31,9 @@ section:not(.hero),footer{border-top:1px solid #383957;padding:46px 0}h2{font-si
 <small>APK · 113 MB · Android 7.0 trở lên</small>
 <small>Màn hình ô tô đời cũ (32-bit): <a href="https://github.com/layatai/tomiro/releases/download/v1.0.0-71/Tomiro-1.0.0-71-armeabi-v7a.apk">bản armeabi-v7a · 98 MB</a> · <a href="https://github.com/layatai/tomiro/releases/download/v1.0.0-71/Tomiro-1.0.0-71.apk">bản đầy đủ · 213 MB</a></small>
 <small>Chứng chỉ Android Debug · <a href="#cai-dat">Hướng dẫn cài đặt</a></small>
+<a class="cta dev" href="https://github.com/layatai/tomiro/releases/download/v1.0.0-131-dev/Tomiro-1.0.0-131-dev.apk">Tải bản Dev 131 · 248 MB</a>
+<small>Cài song song với bản 71 · Cài đặt và lịch sử riêng</small>
+<small><a href="#dev">Tính năng mới và mã kiểm tra</a></small>
 <a class="watch" href="#demo">▶ Xem video giới thiệu · 22 giây</a>
 </div>
 <figure><div class="dash" aria-label="Ví dụ xe chạy 76 km/h, tốc độ tối đa 80, tối thiểu 60">
@@ -58,6 +62,7 @@ section:not(.hero),footer{border-top:1px solid #383957;padding:46px 0}h2{font-si
 <ol><li>Đỗ xe an toàn. Tải <strong>Tomiro-1.0.0-71-arm64-v8a.apk</strong> từ nút phía trên. Nếu Android báo “Ứng dụng chưa được cài đặt”, hãy giải phóng bộ nhớ hoặc dùng bản armeabi-v7a.</li>
 <li>Mở tệp trong thư mục Tải xuống. Kiểm tra tên ứng dụng và nguồn tải trước khi cài đặt. Nếu Android chặn tệp vì lý do bảo mật, hãy dừng lại.</li>
 <li>Mở Tomiro và cấp quyền vị trí để xem tốc độ. Camera hành trình chỉ cần thiết khi bạn muốn quay video.</li></ol>
+<details open id="dev"><summary>Bản phát triển 131</summary><p>Bản Dev có chế độ HUD, lựa chọn loại xe và cải tiến nhận diện biển báo khu đông dân cư, đường người đi bộ sang ngang và biển phụ.</p><p>Để tải bản đồ ngoại tuyến, mở Điều chỉnh → Giao diện → Tải bản đồ theo tỉnh. Khi tải bản đồ, GitHub nhận địa chỉ IP và biết khu vực được tải.</p><p>APK Android Debug · com.layatai.speedalert.survey · SHA-256</p><code>aa47a62beae04a6e37585a1600824f8bcec6e2badb6abc8e30d83cdc1ca258f7</code></details>
 <details><summary>Có gì mới trong bản 71?</summary><p>Nhận diện đèn tín hiệu được làm lại: đọc đèn đỏ và đèn xanh cả ban ngày lẫn ban đêm, kèm số giây đếm ngược khi nhìn rõ. Lời báo đèn không còn bị ngắt giữa chừng khi đèn khuất trong chốc lát. Một số đèn vẫn có thể bị bỏ sót, nhất là đèn ở xa và ban đêm. Vuốt hình camera lên xuống khi đang quay không còn làm ngắt video. Làn đường vẽ cong theo vạch sơn ở khúc cua thật.</p><a href="https://github.com/layatai/tomiro/releases/tag/v1.0.0-71">Xem chi tiết bản phát hành</a></details>
 <details><summary>Kiểm tra tệp APK</summary><p>Phiên bản 1.0.0, bản dựng 71, ký bằng chứng chỉ Android Debug. Đối chiếu mã SHA-256 của tệp đã tải với giá trị tương ứng.</p><p>arm64-v8a</p><code>e4a3f11367a14cb5bd31130fee589eb56198ef8389b2e5756c5ec408321be380</code><p>armeabi-v7a</p><code>cef5ca1a316fe8cf9e9ca822651fce501cf8794013e3c5898c584b0874f75f37</code><p>Bản đầy đủ</p><code>3ec9d59e42dbd487c98743895d258943132e70203431930ec83a3aadabe230d9</code></details>
 <details open><summary>Giới hạn của bản thử nghiệm</summary><p>Bản đồ có thể thiếu dữ liệu. Camera có thể đọc sai hoặc bỏ sót biển báo. Luôn tuân theo biển báo thực tế và chỉ thao tác khi đã đỗ xe an toàn.</p><p>Nếu bật ưu tiên camera, giới hạn nhận diện từ video thử cũng có thể thay đổi cảnh báo tốc độ.</p></details>
@@ -68,5 +73,5 @@ section:not(.hero),footer{border-top:1px solid #383957;padding:46px 0}h2{font-si
 <details><summary>Bản đồ và dữ liệu</summary><p>Bản thử nghiệm này có sẵn bản đồ ngoại tuyến. Tomiro không tự tải lên hành trình, video hoặc nội dung thông báo.</p><p>Dữ liệu tốc độ tối thiểu © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, theo <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>.</p></details>
 </section>
 </main>
-<footer><span>Tomiro · 1.0.0 (71)</span><a href="https://github.com/layatai/tomiro/issues">Gửi phản hồi trên GitHub</a></footer>
+<footer><span>Tomiro · 1.0.0 (71) · Dev 131</span><a href="https://github.com/layatai/tomiro/issues">Gửi phản hồi trên GitHub</a></footer>
 </body></html>
